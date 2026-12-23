@@ -1,21 +1,57 @@
-# Awesome UGC Ad Prompts
+<div align="center">
 
-Prompts for generating **UGC-style product ad videos** with AI video models — selfie-style testimonials, unboxings, before/after demos. Collected from public posts on X and the community, with full attribution to the original authors.
+# 🛍️ Awesome UGC Ad Prompts
 
-Updated weekly. Sister collection: [awesome-muse-video-prompts](https://github.com/Pixmori/awesome-muse-video-prompts).
+**Copy-paste prompts for AI UGC product ad videos**
 
-## Categories
+*Selfie-style testimonials that look like a real customer filmed them.*
 
-- [Skincare & beauty](prompts/skincare-beauty.md) — 2 prompts
-- Home & kitchen
-- Tech & gadgets
-- Food & drink
-- Fashion & accessories
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+![Prompts](https://img.shields.io/badge/prompts-2-blue)
+![Updated](https://img.shields.io/badge/updated-weekly-orange)
+![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
-## Contributing
+</div>
 
-Found a great UGC ad prompt shared publicly? Open a PR with the title, author handle, link to the original post, and the full prompt in a code block. Only add prompts shared for reuse, and always credit the author.
+---
 
-## License
+## Why this repo
+
+UGC ads outperform polished brand spots — but hiring creators for every product and angle is slow and expensive. AI video models can now generate the selfie-style testimonial itself, *if* the prompt is right: real skin, handheld shake, dialogue that sounds spoken, not scripted.
+
+This collection gathers the **complete, copy-paste-ready prompts** creators publicly share, each verified against the original post and credited to its author. Swap the product, keep the structure.
+
+**2 prompts so far · updated weekly** · Sister collection: [awesome-muse-video-prompts](https://github.com/Pixmori/awesome-muse-video-prompts).
+
+## 📂 Categories
+
+| Category | What's inside | Prompts |
+|---|---|---|
+| 🧴 [Skincare & beauty](prompts/skincare-beauty.md) | Serum testimonials, multi-shot routines | 2 |
+| 🏠 Home & kitchen | *Collecting* | — |
+| 📱 Tech & gadgets | *Collecting* | — |
+| 🍜 Food & drink | *Collecting* | — |
+| 👗 Fashion & accessories | *Collecting* | — |
+
+## 🧪 What makes a UGC prompt work
+
+- **Shot like a phone:** front camera, slight handheld shake, bathroom/kitchen window light
+- **Skin, not filter:** visible pores, real texture, no beauty filter
+- **Dialogue in quotes:** short spoken lines with timestamps, named speaker
+- **Negatives:** no subtitles, no text overlay, no watermark, no morphing hands
+
+## 🤝 Contributing
+
+Found a great UGC ad prompt shared publicly? Open a PR with the title, author handle, link to the original post, and the full prompt in a code block. Only add prompts shared for reuse, and always credit the author. Chinese-language prompts are welcome.
+
+## 📄 License
 
 Curation and documentation are MIT licensed. Individual prompts remain the work of their respective authors, credited in each entry; authors who want a prompt removed can open an issue.
+
+---
+
+<div align="center">
+
+*Collected weekly from public posts · Every prompt verified against its original*
+
+</div>

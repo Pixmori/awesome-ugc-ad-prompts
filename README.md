@@ -6,13 +6,11 @@ Updated weekly. Sister collection: [awesome-muse-video-prompts](https://github.c
 
 ## Categories
 
-- Skincare & beauty
+- [Skincare & beauty](prompts/skincare-beauty.md) — 2 prompts
 - Home & kitchen
 - Tech & gadgets
 - Food & drink
 - Fashion & accessories
-
-_Entries are being collected; the first batch lands with the weekly update._
 
 ## Contributing
 

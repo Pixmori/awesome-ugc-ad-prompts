@@ -75,3 +75,13 @@ Shot 6 — The end frame (13–15s):
 
 Shot 6, 2 seconds. Static close shot, phone resting on the shelf. The serum bottle stands alone on the edge of the white basin, label facing the camera, sharp focus, the bathroom and window softly blurred behind, warm morning sunlight on the glass and a small soft reflection. The top third of the frame is calm and empty, leaving space for a logo and a price. Almost no movement, only the light shifting slightly.
 ```
+
+## Kitchen-counter serum to camera (Wan 2.2)
+
+By AL-Global-Org (MartLLM) — [rendered test clip](https://github.com/AL-Global-Org/awesome-image-generation-1/tree/prompt-pairs/promos/ugc-serum.mp4), rendered with `wan/wan-2-2-5b-text-to-video`. 5s, 9:16.
+
+```
+Realistic vertical phone selfie video, front camera, slight handheld shake. A woman in her late 20s sits at a kitchen table with morning window light behind her, holding a plain amber glass dropper serum bottle up to the lens. Visible skin pores, no beauty filter, no makeup look. She looks into the camera and says, warm and conversational: "I stopped buying three serums. This one is the whole routine." She turns the bottle so the dropper faces the lens, then laughs once. Real ambient room sound and a kettle in the background. No subtitles, no text overlay, no watermark, no morphing hands.
+```
+
+What it gave: the window light, the kettle and the bottle-to-lens turn all landed, and the delivery reads as a real kitchen rather than a set. The hands still go soft at the fingers, so keep the bottle large in frame and the grip shallow. One spoken line only; two lines is where the lip-sync starts to drift.
